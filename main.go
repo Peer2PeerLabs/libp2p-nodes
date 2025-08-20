@@ -72,7 +72,7 @@ func main() {
         fmt.Sscanf(os.Args[1], "%d", &port)
     }
 
-    fmt.Println("Starting libp2p node")
+    fmt.Println("Starting libp2p node!")
 
     node, err := NewLibP2PNode(port)
 
